@@ -22,7 +22,8 @@ def load_num_threads(config_path: str = "config.json") -> int:
         with open(config_path, "r", encoding="utf-8") as f:
             data = json.load(f)
         if "NUM_THREADS" in data:
-            return max(1, int(data["NUM_THREADS"]))
+            # clamp to this machine's cores (22 on the main box, 12 here)
+            return max(1, min(int(data["NUM_THREADS"]), os.cpu_count() or 1))
     return os.cpu_count() or 1
 
 
