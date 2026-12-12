@@ -1,3 +1,41 @@
 {
-  "NUM_THREADS": 22
+  "NUM_THREADS": 22,
+  "WIDTH": 400,
+  "HEIGHT": 300,
+  "SCENES": [
+    "s1",
+    "s2",
+    "s3",
+    "s4",
+    "s5",
+    "s6",
+    "s7"
+  ],
+  "MAIN_BUDGET": 64,
+  "BUDGETS": [
+    32,
+    64,
+    128
+  ],
+  "TEST_SEEDS": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "REFERENCE_SEED": 1001,
+  "REFERENCE_SPP": 4096,
+  "PILOT_SPP": 8,
+  "SHRINK_K": 2.0,
+  "FLOOR_FRAC": 0.1,
+  "BATCH_SIZE": 16,
+  "BATCH_FRAC": 0.25,
+  "REL_EPS": 0.02,
+  "PILOT_REUSE": false,
+  "RULE": "sigma_over_n",
+  "ALLOC_MODE": "oneshot",
+  "SHRINK_MODE": "5x5",
+  "FLOOR_SPP": 2,
+  "SMOOTH_SIGMA": true
 }
